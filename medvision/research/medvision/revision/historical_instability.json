@@ -1,0 +1,133 @@
+[
+  {
+    "algorithm": "TinyFCN",
+    "trial": 0,
+    "largest_dice_drop": 0.0,
+    "from_epoch": 1,
+    "to_epoch": 2,
+    "dice_before": 7.803342137091446e-11,
+    "dice_after": 7.803342137091446e-11,
+    "near_zero_epochs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  },
+  {
+    "algorithm": "TinyFCN",
+    "trial": 1,
+    "largest_dice_drop": -0.32567236292359275,
+    "from_epoch": 16,
+    "to_epoch": 17,
+    "dice_before": 0.36113666256512605,
+    "dice_after": 0.0354642996415333,
+    "near_zero_epochs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ]
+  },
+  {
+    "algorithm": "U-Net",
+    "trial": 0,
+    "largest_dice_drop": -0.05985619985967877,
+    "from_epoch": 19,
+    "to_epoch": 20,
+    "dice_before": 0.5162301225175007,
+    "dice_after": 0.4563739226578219,
+    "near_zero_epochs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  {
+    "algorithm": "U-Net",
+    "trial": 1,
+    "largest_dice_drop": -0.12583230540621515,
+    "from_epoch": 4,
+    "to_epoch": 5,
+    "dice_before": 0.43699503946790463,
+    "dice_after": 0.3111627340616895,
+    "near_zero_epochs": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "algorithm": "U-Net++",
+    "trial": 0,
+    "largest_dice_drop": -0.20020261375121395,
+    "from_epoch": 19,
+    "to_epoch": 20,
+    "dice_before": 0.46292972346039585,
+    "dice_after": 0.2627271097091819,
+    "near_zero_epochs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "algorithm": "U-Net++",
+    "trial": 1,
+    "largest_dice_drop": -0.07101706217737686,
+    "from_epoch": 7,
+    "to_epoch": 8,
+    "dice_before": 0.43070591717072104,
+    "dice_after": 0.3596888549933442,
+    "near_zero_epochs": [
+      1,
+      2
+    ]
+  }
+]

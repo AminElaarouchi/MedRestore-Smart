@@ -1,0 +1,7 @@
+algorithm,trial,lr,loss,threshold,best_epoch,val_dice,train_seconds,checkpoint
+TinyFCN,0,0.001,bce,0.3,1,0.03602330516337643,40.77526519999992,TinyFCN-trial0.pt
+TinyFCN,1,0.003,bce_dice,0.5,19,0.38903135204062983,40.56231499999922,TinyFCN-trial1.pt
+U-Net,0,0.001,bce,0.5,19,0.5162301225175007,325.3391462999989,U-Net-trial0.pt
+U-Net,1,0.003,bce_dice,0.3,19,0.5421167557575451,324.2623188999987,U-Net-trial1.pt
+U-Net++,0,0.001,bce,0.5,19,0.46292972346039585,613.918817400001,U-Netplusplus-trial0.pt
+U-Net++,1,0.003,bce_dice,0.5,19,0.47814014495227836,562.4141634000007,U-Netplusplus-trial1.pt

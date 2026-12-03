@@ -1,0 +1,64 @@
+[
+  {
+    "trial": 0,
+    "checkpoint_epoch": 1,
+    "lr": 0.001,
+    "loss": "bce",
+    "probability_p05_p50_p95": [
+      0.1494698628783226,
+      0.26837246119976044,
+      0.4301161766052246
+    ],
+    "thresholds": [
+      {
+        "threshold": 0.3,
+        "dice": 0.03602330516337643,
+        "mean_foreground_fraction": 0.3666365667684189,
+        "empty_prediction_percent": 0.0
+      },
+      {
+        "threshold": 0.5,
+        "dice": 7.803342137091446e-11,
+        "mean_foreground_fraction": 0.0,
+        "empty_prediction_percent": 100.0
+      },
+      {
+        "threshold": 0.7,
+        "dice": 7.803342137091446e-11,
+        "mean_foreground_fraction": 0.0,
+        "empty_prediction_percent": 100.0
+      }
+    ]
+  },
+  {
+    "trial": 1,
+    "checkpoint_epoch": 19,
+    "lr": 0.003,
+    "loss": "bce_dice",
+    "probability_p05_p50_p95": [
+      9.147321179625578e-06,
+      0.345660462975502,
+      0.5112403035163879
+    ],
+    "thresholds": [
+      {
+        "threshold": 0.3,
+        "dice": 0.3744504198450402,
+        "mean_foreground_fraction": 0.5232495440552566,
+        "empty_prediction_percent": 0.0
+      },
+      {
+        "threshold": 0.5,
+        "dice": 0.38903135204062983,
+        "mean_foreground_fraction": 0.41246871442984273,
+        "empty_prediction_percent": 0.0
+      },
+      {
+        "threshold": 0.7,
+        "dice": 7.803342137091446e-11,
+        "mean_foreground_fraction": 0.0,
+        "empty_prediction_percent": 100.0
+      }
+    ]
+  }
+]

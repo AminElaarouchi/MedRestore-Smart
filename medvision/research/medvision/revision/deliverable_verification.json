@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "pages": 14,
+  "review_points": 15,
+  "tables": 19,
+  "figure_panels": 9,
+  "replication_runs_verified": 6,
+  "replication_seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "models_with_confidence_intervals": 5,
+  "raw_latency_samples": 250,
+  "training_epochs_executed": 0,
+  "checkpoint_hashes_match": true,
+  "split_matches_original_gpu_run": true,
+  "clinical_validation": false
+}

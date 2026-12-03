@@ -1,0 +1,58 @@
+{
+  "algorithm": "U-Net",
+  "checkpoint": "U-Net-trial1.pt",
+  "sha256": "881f0d65fedc3a01c40ad18a93a03432ffa5c6258fa586304da0112ba00bc7c3",
+  "architecture": "custom compact depth3 width8; no pretrained weights",
+  "input_shape": [
+    1,
+    3,
+    128,
+    128
+  ],
+  "normalization": "RGB uint8 /255; bilinear resize128; no mean/std",
+  "mask_threshold": 0.3,
+  "split_sha256": "1ae2f8e3fdf0cb899dd01bf694de558539d382fe11c3b2c8b88f86864bd3650c",
+  "training": {
+    "algorithm": "U-Net",
+    "trial": 1,
+    "lr": 0.003,
+    "loss": "bce_dice",
+    "threshold": 0.3,
+    "best_epoch": 19,
+    "val_dice": 0.5421167557575451,
+    "train_seconds": 324.2623188999987,
+    "checkpoint": "U-Net-trial1.pt"
+  },
+  "seed": 2026,
+  "environment": {
+    "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+    "torch": "2.6.0+cpu",
+    "numpy": "2.2.4",
+    "device": "cpu",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "threads": 4,
+    "seed": 2026,
+    "resolution": 128,
+    "epochs_per_trial": 20,
+    "batch_size": 16,
+    "experiment_id": "epochs20-seed2026",
+    "test_status": "Previously observed at five epochs; follow-up evaluation, not an independent confirmation"
+  },
+  "approved_for_clinical_use": false,
+  "measured_results": {
+    "algorithm": "U-Net",
+    "dice": 0.5451301651402549,
+    "iou": 0.4051045516416983,
+    "precision": 0.5171079248592203,
+    "recall": 0.7634843911953284,
+    "dice_ci_low": 0.5108310019650205,
+    "dice_ci_high": 0.5774877676514408,
+    "val_dice": 0.5421167557575451,
+    "threshold": 0.3,
+    "parameters": 122113,
+    "selected_trial_train_s": 324.2623188999987,
+    "search_train_s": 649.6014651999976,
+    "forward_median_ms": 7.289850000233855
+  },
+  "selection_reason": "Highest predefined validation Dice; follow-up test and CPU forward timing support the choice"
+}

@@ -1,0 +1,4 @@
+# Windows x64 / Python3.12 / PyTorch2.6.0 with bundled CUDA12.4 runtime.
+# Direct publisher wheel with its published SHA256; no floating extra package index.
+-r requirements.txt
+torch @ https://download.pytorch.org/whl/cu124/torch-2.6.0%2Bcu124-cp312-cp312-win_amd64.whl#sha256=3313061c1fec4c7310cf47944e84513dcd27b6173b72a349bb7ca68d0ee6e9c0

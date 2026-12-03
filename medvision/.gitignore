@@ -1,0 +1,50 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Python and training outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+.venv-seg/
+research/medvision/data/
+research/medvision/checkpoints/
+research/medvision/wandb/
+research/medvision/.ipynb_checkpoints/
+research/medvision/.kernels/
+research/medvision/MedVision_Deliverables.zip
+research/medvision/archives/
+research/medvision/runs/
+venv/
+ai/checkpoints/*
+!ai/checkpoints/README.md
+ai/data/
+ai/runs/
+ai/reports/
+*.pt
+*.pth
+*.ckpt
+*.npz
+
+# Flutter and Java build outputs
+.dart_tool/
+.flutter-plugins*
+flutter_app/build/
+flutter_app/.gradle/
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Runtime volumes and local editor files
+pgdata/
+images/
+infrastructure/volumes/
+.idea/
+.vscode/
+*.log
+*.tmp

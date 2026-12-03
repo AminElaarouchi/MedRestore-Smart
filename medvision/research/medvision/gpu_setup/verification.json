@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "runtime": {
+    "requested_device": "cuda",
+    "device": "cuda:0",
+    "torch": "2.6.0+cu124",
+    "cuda_runtime": "12.4",
+    "determinism": "warn_only_cuda",
+    "batch_size": 16,
+    "cublas_workspace_config": ":4096:8",
+    "cudnn_benchmark": false,
+    "tf32": false,
+    "gpu_name": "NVIDIA GeForce RTX 2060",
+    "vram_gib": 5.99969482421875,
+    "compute_capability": [
+      7,
+      5
+    ],
+    "python": "3.12.0",
+    "architecture_list": [
+      "sm_50",
+      "sm_60",
+      "sm_61",
+      "sm_70",
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90"
+    ]
+  },
+  "models": [
+    {
+      "model": "TinyFCN",
+      "shape": [
+        16,
+        1,
+        128,
+        128
+      ],
+      "batch": 16,
+      "gradient_path_finite": true,
+      "weights_unchanged": true,
+      "optimizer_steps": 0,
+      "synthetic_probe_seconds": 0.47827370000231895,
+      "peak_allocated_mib": 66.017578125
+    },
+    {
+      "model": "UNet",
+      "shape": [
+        16,
+        1,
+        128,
+        128
+      ],
+      "batch": 16,
+      "gradient_path_finite": true,
+      "weights_unchanged": true,
+      "optimizer_steps": 0,
+      "synthetic_probe_seconds": 2.136669700001221,
+      "peak_allocated_mib": 187.984375
+    },
+    {
+      "model": "UNetPlusPlus",
+      "shape": [
+        16,
+        1,
+        128,
+        128
+      ],
+      "batch": 16,
+      "gradient_path_finite": true,
+      "weights_unchanged": true,
+      "optimizer_steps": 0,
+      "synthetic_probe_seconds": 0.21380599999974947,
+      "peak_allocated_mib": 385.12841796875
+    }
+  ],
+  "checkpoint_cpu_cuda_max_abs_logit_difference": 1.9431114196777344e-05,
+  "historical_artifacts_unchanged": true,
+  "training_epochs_started": 0,
+  "optimizer_steps": 0,
+  "warnings": [],
+  "test_scope": "Synthetic forward/backward compatibility and frozen checkpoint inference only; not a GPU training benchmark."
+}

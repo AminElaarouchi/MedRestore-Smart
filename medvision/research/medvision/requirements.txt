@@ -1,0 +1,13 @@
+# Python 3.12. Delivered execution used the preinstalled CPU wheel torch2.6.0+cpu.
+torch==2.6.0
+numpy==2.2.4
+Pillow==11.3.0
+matplotlib==3.10.6
+nbformat==5.10.4
+nbclient==0.10.2
+ipykernel==6.30.1
+wandb==0.23.0
+reportlab==4.4.4
+pypdf==6.1.1
+PyMuPDF==1.26.5
+scikit-learn==1.7.2

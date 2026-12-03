@@ -1,0 +1,26 @@
+[
+  {
+    "selected": "U-Net",
+    "comparator": "TinyFCN",
+    "mean_dice_difference": 0.1469035827820082,
+    "ci95_low": 0.11978809693749527,
+    "ci95_high": 0.17433850607265883,
+    "resampling_unit": "image, not patient"
+  },
+  {
+    "selected": "U-Net",
+    "comparator": "U-Net++",
+    "mean_dice_difference": 0.06553453960664964,
+    "ci95_low": 0.04623637232019021,
+    "ci95_high": 0.0850996576776991,
+    "resampling_unit": "image, not patient"
+  },
+  {
+    "selected": "U-Net",
+    "comparator": "SpatialPrior",
+    "mean_dice_difference": 0.1612939610921598,
+    "ci95_low": 0.12839793967031732,
+    "ci95_high": 0.19162678985642512,
+    "resampling_unit": "image, not patient"
+  }
+]

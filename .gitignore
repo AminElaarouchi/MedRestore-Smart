@@ -12,6 +12,15 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .venv/
+.venv-seg/
+research/medvision/data/
+research/medvision/checkpoints/
+research/medvision/wandb/
+research/medvision/.ipynb_checkpoints/
+research/medvision/.kernels/
+research/medvision/MedVision_Deliverables.zip
+research/medvision/archives/
+research/medvision/runs/
 venv/
 ai/checkpoints/*
 !ai/checkpoints/README.md
@@ -39,3 +48,10 @@ infrastructure/volumes/
 .vscode/
 *.log
 *.tmp
+
+# Separate local MedRestore restart and generated previews
+/MedRestore/
+/medvision/tmp/
+/medvision/research/medvision/report/*preview*.png
+/medvision/research/medvision/report/*contact*.png
+/medvision/research/medvision/revision/archive_*/

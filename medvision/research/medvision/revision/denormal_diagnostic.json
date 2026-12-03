@@ -1,0 +1,26 @@
+[
+  {
+    "checkpoint": "initial",
+    "subnormal_parameters_before_flush": 0,
+    "flush_denormal": false,
+    "median_ms": 30.3389
+  },
+  {
+    "checkpoint": "initial",
+    "subnormal_parameters_before_flush": 0,
+    "flush_denormal": true,
+    "median_ms": 19.2561
+  },
+  {
+    "checkpoint": "final",
+    "subnormal_parameters_before_flush": 0,
+    "flush_denormal": false,
+    "median_ms": 66.9625
+  },
+  {
+    "checkpoint": "final",
+    "subnormal_parameters_before_flush": 0,
+    "flush_denormal": true,
+    "median_ms": 11.8145
+  }
+]

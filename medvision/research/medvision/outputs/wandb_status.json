@@ -1,0 +1,56 @@
+{
+  "runs": [
+    {
+      "name": "TinyFCN-trial0",
+      "mode": "online"
+    },
+    {
+      "name": "TinyFCN-trial1",
+      "mode": "online"
+    },
+    {
+      "name": "U-Net-trial0",
+      "mode": "online"
+    },
+    {
+      "name": "U-Net-trial1",
+      "mode": "online"
+    },
+    {
+      "name": "U-Net++-trial0",
+      "mode": "online"
+    },
+    {
+      "name": "U-Net++-trial1",
+      "mode": "online"
+    },
+    {
+      "name": "TinyFCN-heldout-evaluation",
+      "mode": "online"
+    },
+    {
+      "name": "U-Net-heldout-evaluation",
+      "mode": "online"
+    },
+    {
+      "name": "U-Net++-heldout-evaluation",
+      "mode": "online"
+    },
+    {
+      "name": "SpatialPrior-heldout-evaluation",
+      "mode": "online"
+    }
+  ],
+  "urls": [
+    "https://wandb.ai/yassir003-emsi/medvision-smart-segmentation/runs/u7l0ca0k",
+    "https://wandb.ai/yassir003-emsi/medvision-smart-segmentation/runs/zf206hd4",
+    "https://wandb.ai/yassir003-emsi/medvision-smart-segmentation/runs/az1pdqnb",
+    "https://wandb.ai/yassir003-emsi/medvision-smart-segmentation/runs/hh6s0tsl",
+    "https://wandb.ai/yassir003-emsi/medvision-smart-segmentation/runs/ssc39qxx",
+    "https://wandb.ai/yassir003-emsi/medvision-smart-segmentation/runs/k05ytk6u",
+    "https://wandb.ai/yassir003-emsi/medvision-smart-segmentation/runs/eq2hjnv1",
+    "https://wandb.ai/yassir003-emsi/medvision-smart-segmentation/runs/rlkiwldm",
+    "https://wandb.ai/yassir003-emsi/medvision-smart-segmentation/runs/ldu0d9wn",
+    "https://wandb.ai/yassir003-emsi/medvision-smart-segmentation/runs/yxojofqe"
+  ]
+}

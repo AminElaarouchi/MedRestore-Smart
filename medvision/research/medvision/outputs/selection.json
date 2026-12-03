@@ -1,0 +1,112 @@
+{
+  "selected": {
+    "TinyFCN": {
+      "algorithm": "TinyFCN",
+      "trial": 1,
+      "lr": 0.003,
+      "loss": "bce_dice",
+      "threshold": 0.5,
+      "best_epoch": 19,
+      "val_dice": 0.38903135204062983,
+      "train_seconds": 40.56231499999922,
+      "checkpoint": "TinyFCN-trial1.pt"
+    },
+    "U-Net": {
+      "algorithm": "U-Net",
+      "trial": 1,
+      "lr": 0.003,
+      "loss": "bce_dice",
+      "threshold": 0.3,
+      "best_epoch": 19,
+      "val_dice": 0.5421167557575451,
+      "train_seconds": 324.2623188999987,
+      "checkpoint": "U-Net-trial1.pt"
+    },
+    "U-Net++": {
+      "algorithm": "U-Net++",
+      "trial": 1,
+      "lr": 0.003,
+      "loss": "bce_dice",
+      "threshold": 0.5,
+      "best_epoch": 19,
+      "val_dice": 0.47814014495227836,
+      "train_seconds": 562.4141634000007,
+      "checkpoint": "U-Netplusplus-trial1.pt"
+    },
+    "SpatialPrior": {
+      "algorithm": "SpatialPrior",
+      "threshold": 0.3,
+      "val_dice": 0.3648503886014221,
+      "train_seconds": 0.1036221000013029
+    }
+  },
+  "recommended_before_test": "U-Net",
+  "trials": [
+    {
+      "algorithm": "TinyFCN",
+      "trial": 0,
+      "lr": 0.001,
+      "loss": "bce",
+      "threshold": 0.3,
+      "best_epoch": 1,
+      "val_dice": 0.03602330516337643,
+      "train_seconds": 40.77526519999992,
+      "checkpoint": "TinyFCN-trial0.pt"
+    },
+    {
+      "algorithm": "TinyFCN",
+      "trial": 1,
+      "lr": 0.003,
+      "loss": "bce_dice",
+      "threshold": 0.5,
+      "best_epoch": 19,
+      "val_dice": 0.38903135204062983,
+      "train_seconds": 40.56231499999922,
+      "checkpoint": "TinyFCN-trial1.pt"
+    },
+    {
+      "algorithm": "U-Net",
+      "trial": 0,
+      "lr": 0.001,
+      "loss": "bce",
+      "threshold": 0.5,
+      "best_epoch": 19,
+      "val_dice": 0.5162301225175007,
+      "train_seconds": 325.3391462999989,
+      "checkpoint": "U-Net-trial0.pt"
+    },
+    {
+      "algorithm": "U-Net",
+      "trial": 1,
+      "lr": 0.003,
+      "loss": "bce_dice",
+      "threshold": 0.3,
+      "best_epoch": 19,
+      "val_dice": 0.5421167557575451,
+      "train_seconds": 324.2623188999987,
+      "checkpoint": "U-Net-trial1.pt"
+    },
+    {
+      "algorithm": "U-Net++",
+      "trial": 0,
+      "lr": 0.001,
+      "loss": "bce",
+      "threshold": 0.5,
+      "best_epoch": 19,
+      "val_dice": 0.46292972346039585,
+      "train_seconds": 613.918817400001,
+      "checkpoint": "U-Netplusplus-trial0.pt"
+    },
+    {
+      "algorithm": "U-Net++",
+      "trial": 1,
+      "lr": 0.003,
+      "loss": "bce_dice",
+      "threshold": 0.5,
+      "best_epoch": 19,
+      "val_dice": 0.47814014495227836,
+      "train_seconds": 562.4141634000007,
+      "checkpoint": "U-Netplusplus-trial1.pt"
+    }
+  ]
+}

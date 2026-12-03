@@ -1,0 +1,126 @@
+{
+  "audit_type": "Inference only; no training, optimizer steps or new W&B runs",
+  "checkpoint": "checkpoints\\U-Net-trial1.pt",
+  "checkpoint_sha256": "881f0d65fedc3a01c40ad18a93a03432ffa5c6258fa586304da0112ba00bc7c3",
+  "checkpoint_epoch": 19,
+  "parameters": 122113,
+  "evaluations": {
+    "train": {
+      "n": 697,
+      "bce_dice_loss": 0.8662615438102821,
+      "thresholds": {
+        "0.3": {
+          "dice": 0.547205612399632,
+          "iou": 0.414111921375902,
+          "precision": 0.5023095931383634,
+          "recall": 0.7781930551637838
+        },
+        "0.5": {
+          "dice": 0.5531258843656334,
+          "iou": 0.4208289960465227,
+          "precision": 0.544525229336065,
+          "recall": 0.7206101303087605
+        }
+      }
+    },
+    "val": {
+      "n": 151,
+      "bce_dice_loss": 0.8792533673198017,
+      "thresholds": {
+        "0.3": {
+          "dice": 0.5421167557575451,
+          "iou": 0.4109461236713242,
+          "precision": 0.5075193954784455,
+          "recall": 0.7296689613622337
+        },
+        "0.5": {
+          "dice": 0.5383466066414576,
+          "iou": 0.4089442657109795,
+          "precision": 0.5437230315418168,
+          "recall": 0.6664853464860941
+        }
+      }
+    },
+    "test": {
+      "n": 152,
+      "bce_dice_loss": 0.9020806739204809,
+      "thresholds": {
+        "0.3": {
+          "dice": 0.5451301651402549,
+          "iou": 0.4051045516416983,
+          "precision": 0.5171079248592203,
+          "recall": 0.7634843911953284
+        },
+        "0.5": {
+          "dice": 0.5481373721752257,
+          "iou": 0.40951955802499374,
+          "precision": 0.5576802675805093,
+          "recall": 0.7086633166369701
+        }
+      }
+    }
+  },
+  "train_minus_val_dice": 0.005088856642086803,
+  "exploratory_image_bootstrap_gap_ci95": [
+    -0.03813514307208227,
+    0.04937297019775665
+  ],
+  "curve_statistics": {
+    "early_epochs_6_to_10_mean_train_loss": 0.9848115798048515,
+    "early_epochs_6_to_10_mean_val_loss": 0.9768675684928894,
+    "late_epochs_16_to_20_mean_train_loss": 0.8886679758129367,
+    "late_epochs_16_to_20_mean_val_loss": 0.9148150205612182,
+    "epoch19": {
+      "algorithm": "U-Net",
+      "trial": 1,
+      "epoch": 19,
+      "epochs_budget": 20,
+      "train_loss": 0.8790717644876181,
+      "val_loss": 0.8792535066604614,
+      "val_dice": 0.5383466066414576,
+      "val_iou": 0.4089442657109795,
+      "lr": 0.003,
+      "gradient_norm_last_batch": 1.5944983959197998,
+      "epoch_seconds": 16.741801000000123
+    },
+    "epoch20": {
+      "algorithm": "U-Net",
+      "trial": 1,
+      "epoch": 20,
+      "epochs_budget": 20,
+      "train_loss": 0.8651522134605747,
+      "val_loss": 0.9359570741653442,
+      "val_dice": 0.464833752112578,
+      "val_iou": 0.34308496670364014,
+      "lr": 0.003,
+      "gradient_norm_last_batch": 4.864532947540283,
+      "epoch_seconds": 18.212481999999
+    }
+  },
+  "split_checks": {
+    "ids_disjoint": true,
+    "image_hashes_disjoint": true,
+    "near_duplicate_pairs_same_split": true,
+    "patient_independence": "not established; IDs unavailable"
+  },
+  "inference_seconds": 20.764326900000015,
+  "original_experiment_files_unchanged": true,
+  "resume_checkpoint": "Weights only. Suitable for a warm start with a NEW optimizer; not an exact resume of epoch20.",
+  "architecture_readiness": "Loadable, finite, trainable122113-parameter U-Net; structurally suitable for further experiments.",
+  "observed_overfitting_assessment": "No clear evidence of substantial overfitting at the selected checkpoint: very small observed train-validation Dice gap and close validation/test Dice. This does not prove absence of overfitting.",
+  "long_run_readiness": "Current notebook is not ready for reliable unattended100/150-epoch continuation without the listed safeguards.",
+  "long_run_gaps": [
+    "No early stopping; epoch budget alone controls the training loop.",
+    "No learning-rate scheduler: learning rate stays at0.003 in the selected trial.",
+    "No training-only paired image/mask augmentation or weight decay in the current baseline.",
+    "Only state_dict weights are saved; no Adam state, RNG states, completed epoch or scheduler state for exact resume.",
+    "The runner initializes new model/optimizer instances and does not load the selected checkpoint for warm-start training.",
+    "Notebook training-cell timeout is7200s; full six-trial100/150-epoch runs may exceed it.",
+    "Output paths are reused; the budget-analysis helper requires20 epochs and documentation names20 explicitly."
+  ],
+  "limits": [
+    "No audit can prove absence of overfitting or predict behavior after100/150 epochs.",
+    "Train/validation gap and bootstrap are descriptive; the model was fitted on train and selected on validation.",
+    "The same test was previously observed; this is a reproducibility check, not new independent evidence."
+  ]
+}

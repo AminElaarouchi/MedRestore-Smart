@@ -1,0 +1,9 @@
+{
+  "checks": "verify_deliverables.py exit0: seven executed code cells, embedded figures, four algorithms, disjoint split IDs, checkpoint SHA256, four PDF pages, no embedded W&B key, 20 epochs in each of six neural trials",
+  "training": "120 real epochs; six trials trained from scratch on CPU; fixed seed2026",
+  "fairness": "Frozen split identical; maximum metric difference from archived first-five-epoch prefixes: 0.0",
+  "visual_review": "All four report pages rendered and inspected; final page reinspected after conclusion update; no clipping or overlap",
+  "recommended_model": "U-Net; best checkpoint epoch19; BCE+Dice; lr0.003; threshold0.3",
+  "test_status": "Follow-up on the previously observed test split, not an independent confirmation",
+  "logging": "Ten online W&B runs in epochs20-seed2026 group; no images or credentials embedded"
+}

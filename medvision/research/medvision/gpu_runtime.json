@@ -1,0 +1,7 @@
+{
+  "device": "cuda",
+  "cuda_index": 0,
+  "determinism": "warn_only",
+  "cublas_workspace_config": ":4096:8",
+  "batch_size": 16
+}

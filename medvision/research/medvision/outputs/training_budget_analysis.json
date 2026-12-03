@@ -1,0 +1,91 @@
+{
+  "completed_epochs": 120,
+  "trials": 6,
+  "frozen_split_matches": true,
+  "first_five_epoch_metric_max_abs_difference": 0.0,
+  "selected_at_five_epochs": "U-Net",
+  "selected_at_twenty_epochs": "U-Net",
+  "selection_rule": "Maximum validation Dice after predefined threshold calibration; no test ranking used.",
+  "test_status": "Previously observed at five epochs; follow-up evaluation, not an independent confirmation",
+  "comparison": [
+    {
+      "algorithm": "TinyFCN",
+      "val_dice_epochs05": 0.17796396490515298,
+      "val_dice_epochs20": 0.38903135204062983,
+      "val_dice_change": 0.21106738713547685,
+      "test_dice_epochs05": 0.20160985855145816,
+      "test_dice_epochs20": 0.3982265823582468,
+      "test_dice_change": 0.19661672380678866,
+      "test_iou_epochs05": 0.12422307637161203,
+      "test_iou_epochs20": 0.27737723559116506
+    },
+    {
+      "algorithm": "U-Net",
+      "val_dice_epochs05": 0.47479981301179314,
+      "val_dice_epochs20": 0.5421167557575451,
+      "val_dice_change": 0.067316942745752,
+      "test_dice_epochs05": 0.4694703908478491,
+      "test_dice_epochs20": 0.5451301651402549,
+      "test_dice_change": 0.07565977429240583,
+      "test_iou_epochs05": 0.33741183279869186,
+      "test_iou_epochs20": 0.4051045516416983
+    },
+    {
+      "algorithm": "U-Net++",
+      "val_dice_epochs05": 0.4402459792865157,
+      "val_dice_epochs20": 0.47814014495227836,
+      "val_dice_change": 0.03789416566576265,
+      "test_dice_epochs05": 0.44931810736571304,
+      "test_dice_epochs20": 0.4795956255336053,
+      "test_dice_change": 0.03027751816789226,
+      "test_iou_epochs05": 0.3171796234413606,
+      "test_iou_epochs20": 0.3479350883155046
+    },
+    {
+      "algorithm": "SpatialPrior",
+      "val_dice_epochs05": 0.3648503886014221,
+      "val_dice_epochs20": 0.3648503886014221,
+      "val_dice_change": 0.0,
+      "test_dice_epochs05": 0.3838362040480952,
+      "test_dice_epochs20": 0.3838362040480952,
+      "test_dice_change": 0.0,
+      "test_iou_epochs05": 0.2586433930503504,
+      "test_iou_epochs20": 0.2586433930503504
+    }
+  ],
+  "curve_diagnostics": [
+    {
+      "algorithm": "TinyFCN",
+      "selected_trial": 1,
+      "best_epoch": 19,
+      "epochs_completed": 20,
+      "val_dice_epoch20_at_05": 0.2201989690629648,
+      "val_dice_change_epoch16_to20_at_05": -0.14093769350216126,
+      "val_loss_epoch20": 1.0998176336288452,
+      "train_loss_epoch20": 1.1081908968634038,
+      "note": "A slope or an earlier best epoch alone does not establish convergence."
+    },
+    {
+      "algorithm": "U-Net",
+      "selected_trial": 1,
+      "best_epoch": 19,
+      "epochs_completed": 20,
+      "val_dice_epoch20_at_05": 0.464833752112578,
+      "val_dice_change_epoch16_to20_at_05": 0.046368385473683105,
+      "val_loss_epoch20": 0.9359570741653442,
+      "train_loss_epoch20": 0.8651522134605747,
+      "note": "A slope or an earlier best epoch alone does not establish convergence."
+    },
+    {
+      "algorithm": "U-Net++",
+      "selected_trial": 1,
+      "best_epoch": 19,
+      "epochs_completed": 20,
+      "val_dice_epoch20_at_05": 0.4165457076624782,
+      "val_dice_change_epoch16_to20_at_05": -0.023290729507144725,
+      "val_loss_epoch20": 0.9917702674865723,
+      "train_loss_epoch20": 0.9629628187956735,
+      "note": "A slope or an earlier best epoch alone does not establish convergence."
+    }
+  ]
+}

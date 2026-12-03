@@ -1,0 +1,128 @@
+[
+  {
+    "algorithm": "TinyFCN",
+    "checkpoint": "TinyFCN-trial1.pt",
+    "sha256": "a2974e05da920faa050d7af349ab04c39c6f3136489ec72e2deb48ea0b9dbb18",
+    "architecture": "custom compact depth3 width8; no pretrained weights",
+    "input_shape": [
+      1,
+      3,
+      128,
+      128
+    ],
+    "normalization": "RGB uint8 /255; bilinear resize128; no mean/std",
+    "mask_threshold": 0.5,
+    "split_sha256": "1ae2f8e3fdf0cb899dd01bf694de558539d382fe11c3b2c8b88f86864bd3650c",
+    "training": {
+      "algorithm": "TinyFCN",
+      "trial": 1,
+      "lr": 0.003,
+      "loss": "bce_dice",
+      "threshold": 0.5,
+      "best_epoch": 19,
+      "val_dice": 0.38903135204062983,
+      "train_seconds": 40.56231499999922,
+      "checkpoint": "TinyFCN-trial1.pt"
+    },
+    "seed": 2026,
+    "environment": {
+      "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+      "torch": "2.6.0+cpu",
+      "numpy": "2.2.4",
+      "device": "cpu",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "threads": 4,
+      "seed": 2026,
+      "resolution": 128,
+      "epochs_per_trial": 20,
+      "batch_size": 16,
+      "experiment_id": "epochs20-seed2026",
+      "test_status": "Previously observed at five epochs; follow-up evaluation, not an independent confirmation"
+    },
+    "approved_for_clinical_use": false
+  },
+  {
+    "algorithm": "U-Net",
+    "checkpoint": "U-Net-trial1.pt",
+    "sha256": "881f0d65fedc3a01c40ad18a93a03432ffa5c6258fa586304da0112ba00bc7c3",
+    "architecture": "custom compact depth3 width8; no pretrained weights",
+    "input_shape": [
+      1,
+      3,
+      128,
+      128
+    ],
+    "normalization": "RGB uint8 /255; bilinear resize128; no mean/std",
+    "mask_threshold": 0.3,
+    "split_sha256": "1ae2f8e3fdf0cb899dd01bf694de558539d382fe11c3b2c8b88f86864bd3650c",
+    "training": {
+      "algorithm": "U-Net",
+      "trial": 1,
+      "lr": 0.003,
+      "loss": "bce_dice",
+      "threshold": 0.3,
+      "best_epoch": 19,
+      "val_dice": 0.5421167557575451,
+      "train_seconds": 324.2623188999987,
+      "checkpoint": "U-Net-trial1.pt"
+    },
+    "seed": 2026,
+    "environment": {
+      "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+      "torch": "2.6.0+cpu",
+      "numpy": "2.2.4",
+      "device": "cpu",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "threads": 4,
+      "seed": 2026,
+      "resolution": 128,
+      "epochs_per_trial": 20,
+      "batch_size": 16,
+      "experiment_id": "epochs20-seed2026",
+      "test_status": "Previously observed at five epochs; follow-up evaluation, not an independent confirmation"
+    },
+    "approved_for_clinical_use": false
+  },
+  {
+    "algorithm": "U-Net++",
+    "checkpoint": "U-Netplusplus-trial1.pt",
+    "sha256": "ca66784af50661519855482cd06734c479d804ebdab7fae08d341b60596bf9ed",
+    "architecture": "custom compact depth3 width8; no pretrained weights",
+    "input_shape": [
+      1,
+      3,
+      128,
+      128
+    ],
+    "normalization": "RGB uint8 /255; bilinear resize128; no mean/std",
+    "mask_threshold": 0.5,
+    "split_sha256": "1ae2f8e3fdf0cb899dd01bf694de558539d382fe11c3b2c8b88f86864bd3650c",
+    "training": {
+      "algorithm": "U-Net++",
+      "trial": 1,
+      "lr": 0.003,
+      "loss": "bce_dice",
+      "threshold": 0.5,
+      "best_epoch": 19,
+      "val_dice": 0.47814014495227836,
+      "train_seconds": 562.4141634000007,
+      "checkpoint": "U-Netplusplus-trial1.pt"
+    },
+    "seed": 2026,
+    "environment": {
+      "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+      "torch": "2.6.0+cpu",
+      "numpy": "2.2.4",
+      "device": "cpu",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "threads": 4,
+      "seed": 2026,
+      "resolution": 128,
+      "epochs_per_trial": 20,
+      "batch_size": 16,
+      "experiment_id": "epochs20-seed2026",
+      "test_status": "Previously observed at five epochs; follow-up evaluation, not an independent confirmation"
+    },
+    "approved_for_clinical_use": false
+  }
+]

@@ -1,0 +1,3 @@
+# Inference-only scientific revision; tested in the existing Python3.12 environment.
+-r requirements.txt
+scipy==1.18.1

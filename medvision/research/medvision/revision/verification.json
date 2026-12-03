@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "training_epochs_executed": 0,
+  "optimizer_steps": 0,
+  "checkpoint_hashes_unchanged": true,
+  "checkpoint_hashes": {
+    "checkpoints\\TinyFCN-trial0.pt": "852b5a6ad50db005b6844134166a4a55f615c317355b79da9fda00f761e1b050",
+    "checkpoints\\TinyFCN-trial1.pt": "a2974e05da920faa050d7af349ab04c39c6f3136489ec72e2deb48ea0b9dbb18",
+    "checkpoints\\U-Net-trial0.pt": "c14c800cf4654daee13a08de761613edd5553dae9588966fd825f144dbe8cd4c",
+    "checkpoints\\U-Net-trial1.pt": "881f0d65fedc3a01c40ad18a93a03432ffa5c6258fa586304da0112ba00bc7c3",
+    "checkpoints\\U-Netplusplus-trial0.pt": "37a67c3aabee573eb4c0be49a660930adc892657c14d7a0a7fe569e2db864c27",
+    "checkpoints\\U-Netplusplus-trial1.pt": "ca66784af50661519855482cd06734c479d804ebdab7fae08d341b60596bf9ed",
+    "runs\\unet_gpu_warmstart100\\best_weights.pt": "e9ab119698ce8a966243e57951a050f049b9a57ef15e49dd2974a77d9ae04f8c",
+    "runs\\unet_gpu_warmstart100\\last_resume.pt": "ade00e2a2942770800bd216589ee5c1a6262fb94daa2db041fc6170aae2aea0d"
+  },
+  "frozen_split_unchanged": true,
+  "evaluation_only": true,
+  "bootstrap_replicates": 1000,
+  "seed": 2026,
+  "device_for_inference": "cuda:0",
+  "test_is_previously_observed": true
+}
